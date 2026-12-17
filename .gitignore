@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+01_rag_langgraph/index/
+04_memory_mem0/.data/
+.DS_Store
+.deepeval/

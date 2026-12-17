@@ -1,0 +1,15 @@
+Transformers are a deep learning architecture introduced in the 2017 paper "Attention Is All You Need". They use self-attention to process all tokens of a sequence in parallel, which makes them much faster to train than recurrent networks. Most modern large language models, including Gemini, are transformers.
+
+Retrieval-Augmented Generation (RAG) combines a search step with a language model. The system first retrieves relevant passages from a knowledge base, then gives them to the model as context. This lets the model answer questions about private or fresh information it was never trained on, and it reduces hallucinations.
+
+Embeddings are lists of numbers that capture the meaning of a piece of text. Texts with similar meaning get vectors that are close together. Embeddings power semantic search: you embed the question, then look for the nearest document vectors.
+
+A vector database stores embeddings and finds the nearest ones quickly using approximate nearest neighbour (ANN) search. Popular choices are Qdrant, Chroma, Pinecone, Weaviate and pgvector. FAISS is an open-source library for the same job.
+
+Chunking means splitting long documents into smaller pieces before embedding them. Chunks that are too small lose context; chunks that are too large dilute the meaning. A common starting point is 500 to 1000 characters with a small overlap between neighbouring chunks.
+
+LangGraph is a library for building agents as graphs. Each node is a function that reads and updates a shared state, and edges decide which node runs next. A typical agent loop is: the model decides, a tool node runs the tool, and control returns to the model until it has a final answer.
+
+An AI agent is a program in which a language model decides which actions to take, such as calling a search tool or a calculator, observes the results, and repeats until the task is done.
+
+Hallucination is when a language model states something that sounds confident but is false. Grounding answers in retrieved documents and asking the model to cite its sources are two common ways to reduce it.

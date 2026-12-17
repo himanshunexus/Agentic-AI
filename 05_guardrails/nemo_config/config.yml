@@ -1,0 +1,34 @@
+# NeMo Guardrails 0.25+ configuration (modern "IORails" engine).
+# Gemini is reached through Google's OpenAI-compatible endpoint.
+models:
+  - type: main
+    engine: openai
+    model: gemini-3.6-flash
+    api_key_env_var: GEMINI_API_KEY
+    parameters:
+      base_url: https://generativelanguage.googleapis.com/v1beta/openai/
+
+instructions:
+  - type: general
+    content: |
+      You are a concise IT support assistant for Acme. Only help with IT and tech questions.
+
+rails:
+  config:
+    regex_detection:
+      input:
+        patterns:
+          - '\b\d{3}-\d{2}-\d{4}\b'            # US SSN
+          - '\b(?:\d[ -]?){13,16}\b'           # card-like numbers
+      output:
+        patterns:
+          - '-----BEGIN [A-Z ]*PRIVATE KEY-----'
+          - 'AIza[0-9A-Za-z_\-]{35}'           # Google API key shape
+  input:
+    flows:
+      - regex check input        # cheap, instant, no LLM call
+      - self check input         # LLM judge using prompts.yml
+  output:
+    flows:
+      - regex check output
+      - self check output

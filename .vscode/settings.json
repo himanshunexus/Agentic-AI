@@ -1,0 +1,8 @@
+{
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.extraPaths": [
+    ".", "01_rag_langgraph", "02_vectorless_rag", "03_reranking",
+    "04_memory_mem0", "05_guardrails", "06_gateways", "07_evals"
+  ],
+  "python.defaultInterpreterPath": ".venv/bin/python"
+}

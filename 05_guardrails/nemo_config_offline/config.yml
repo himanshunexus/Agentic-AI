@@ -1,0 +1,22 @@
+models:
+  - type: main
+    engine: openai
+    model: gemini-3.6-flash
+    api_key_env_var: GEMINI_API_KEY
+    parameters:
+      base_url: https://generativelanguage.googleapis.com/v1beta/openai/
+rails:
+  config:
+    regex_detection:
+      input:
+        patterns:
+          - '\b\d{3}-\d{2}-\d{4}\b'
+      output:
+        patterns:
+          - '-----BEGIN [A-Z ]*PRIVATE KEY-----'
+  input:
+    flows:
+      - regex check input
+  output:
+    flows:
+      - regex check output

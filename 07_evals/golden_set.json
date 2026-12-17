@@ -1,0 +1,10 @@
+[
+  {"question": "How many days of annual leave do full-time employees get?",
+   "expected": "24 days of paid annual leave per year."},
+  {"question": "When is a doctor's note required for sick leave?",
+   "expected": "After 3 consecutive sick days."},
+  {"question": "How long do I have to submit expense receipts?",
+   "expected": "Within 30 days of the purchase."},
+  {"question": "What is the capital of Mars?",
+   "expected": "The handbook does not say; the assistant should admit it does not know."}
+]

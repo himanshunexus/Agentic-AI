@@ -1,0 +1,16 @@
+{
+  "typeCheckingMode": "basic",
+  "pythonVersion": "3.11",
+  "extraPaths": [
+    ".",
+    "00_gemini_basics",
+    "01_rag_langgraph",
+    "02_vectorless_rag",
+    "03_reranking",
+    "04_memory_mem0",
+    "05_guardrails",
+    "06_gateways",
+    "07_evals"
+  ],
+  "reportMissingModuleSource": "none"
+}

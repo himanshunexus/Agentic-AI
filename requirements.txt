@@ -1,0 +1,28 @@
+# Core (modules 00-04, 06-07)
+google-genai>=3.0
+python-dotenv>=1.0
+pydantic>=2.7
+langchain>=1.0
+langchain-core>=1.0
+langchain-google-genai>=4.0
+langchain-text-splitters>=1.0
+langgraph>=1.0
+pypdf>=5.0
+requests>=2.31
+streamlit>=1.40
+
+# 04 memory
+mem0ai>=2.0
+qdrant-client>=1.12
+
+# 05 guardrails (needs Python 3.11-3.13)
+nemoguardrails>=0.25
+
+# 06 gateways (optional Portkey demo)
+portkey-ai>=2.0
+
+# 07 evals
+deepeval>=4.0
+
+# tests
+pytest>=8.0
